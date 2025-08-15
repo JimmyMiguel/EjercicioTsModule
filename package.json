@@ -2,17 +2,20 @@
   "name": "ts-es-modules-web",
   "version": "0.0.1",
   "description": "",
+  "type": "module",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc",
-    "dev": "http-server & tsc -w",
-    "start": "http-server"
+    "build": "node init && tsc",
+    "dev": "node init && http-server & tsc -w",
+    "start": "node init && http-server"
   },
   "keywords": [],
   "author": "Marce Zapaia <marce@apx.school> (https://apx.school)",
   "license": "ISC",
   "devDependencies": {
+    "dotenv": "^8.2.0",
     "http-server": "^14.1.1",
+    "node-fetch": "^3.3.2",
     "typescript": "^5.3.3"
   }
 }
